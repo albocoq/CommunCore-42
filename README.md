@@ -4,6 +4,7 @@ Personal repository containing my projects from the 42 curriculum. Each folder i
 
 ## 🌟 Featured Projects
 
+*   **[ft_transcendence](./ft_transcendence)** (TypeScript / Web): An Instagram-like social platform dedicated to food and restaurants. **Focus:** Full-stack web development, real-time interactions (WebSockets & JWT authentication), user feeds, and containerized deployment.
 *   **[minishell](./minishell)** (C): A lightweight Bash-like command interpreter. **Focus:** Process creation (`fork`, `execve`), file descriptors, pipes, and signal handling.
 *   **[cube3d](./cube3d)** (C): A 3D raycasting engine inspired by Wolfenstein 3D. **Focus:** Raycasting math, graphics rendering with MLX42, and event handling.
 *   **[ft_irc](./ft_irc)** (C++98): An IRC server using non-blocking sockets. **Focus:** Object-Oriented Programming (OOP), network programming, and multiplexing (`poll`/`select`).
@@ -25,6 +26,7 @@ Personal repository containing my projects from the 42 curriculum. Each folder i
 | 2 | [cube3d](./cube3d) | C | 3D Raycasting engine (Cub3D) |
 | 3 | [minishell](./minishell) | C | Bash-like command interpreter |
 | 3 | [ft_irc](./ft_irc) | C++98 | IRC server with non-blocking sockets |
+| 4 | [ft_transcendence](./ft_transcendence) | Full-Stack Web | Instagram-like social web app for food and restaurants |
 | Bonus | [NetPractice](./NetPractice) | — | IP subnetting exercises |
 | CPP | [CPP](./CPP) | C++98 | Object-Oriented C++ modules 00-09 |
 
